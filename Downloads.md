@@ -29,4 +29,6 @@ Build artifacts are now made available from:
     * [gwt-voices-1.0.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.0.0.jar)
     * [gwt-voices-0.9.3.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-0.9.3.jar)
     * [gwt-voices-0.9.2.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-0.9.2.jar)
-  1. (Downloads prior to 3.3.1 are also available from the [old downloads page](https://code.google.com/p/gwt-voices/downloads/list))
+    * [gwt-voices-0.9.1.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-0.9.1.jar)
+    * [gwt-voices-0.9.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-0.9.jar)
+    * [Even older downloads](https://gwt-log.storage.googleapis.com/)

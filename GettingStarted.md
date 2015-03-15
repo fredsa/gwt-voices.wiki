@@ -8,52 +8,52 @@ Please make sure your you GWT and gwt-voices versions are compatible.
 
 | **If you are using GWT version...** | **Then use gwt-voices version...** |
 |:------------------------------------|:-----------------------------------|
-| [GWT 2.6.1](http://code.google.com/p/google-web-toolkit/downloads/list) or newer | [gwt-voices-3.3.2.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.6.0](http://code.google.com/p/google-web-toolkit/downloads/list) or newer | [gwt-voices-3.3.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.5.0](http://code.google.com/p/google-web-toolkit/downloads/list) or newer | [gwt-voices-3.2.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.4.0](http://code.google.com/p/google-web-toolkit/downloads/list) or newer | [gwt-voices-2.1.8.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.3.0](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-2.1.2.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.2.0](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-2.0.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.1.1](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-2.0.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.1.0](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-2.0.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 2.0](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-1.7.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.7.0](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-1.6.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.6.4](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-1.6.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.5.3](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-1.5.5.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.5.2](http://code.google.com/p/google-web-toolkit/downloads/list) | [gwt-voices-1.5.5.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.5.1](http://code.google.com/p/google-web-toolkit/downloads/list) (1.5 RC2) | [gwt-voices-1.5.5.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.5.0](http://code.google.com/p/google-web-toolkit/downloads/list) (1.5 RC1) | [gwt-voices-1.5.5.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.4.62](http://code.google.com/p/google-web-toolkit/downloads/list) (1.4 update 2) | [gwt-voices-1.0.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.4.61](http://code.google.com/p/google-web-toolkit/downloads/list) (1.4 update) | [gwt-voices-1.0.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
-| [GWT 1.4.60](http://code.google.com/p/google-web-toolkit/downloads/list) (1.4) | [gwt-voices-1.0.0.jar](https://code.google.com/p/gwt-voices/wiki/Downloads) |
+| [GWT 2.6.1](http://www.gwtproject.org/versions.html) or newer | [gwt-voices-3.3.2.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-3.3.2.jar) |
+| [GWT 2.6.0](http://www.gwtproject.org/versions.html) or newer | [gwt-voices-3.3.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-3.3.0.jar) |
+| [GWT 2.5.0](http://www.gwtproject.org/versions.html) or newer | [gwt-voices-3.2.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-3.2.0.jar) |
+| [GWT 2.4.0](http://www.gwtproject.org/versions.html) or newer | [gwt-voices-2.1.8.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-2.1.8.jar) |
+| [GWT 2.3.0](http://www.gwtproject.org/versions.html) | [gwt-voices-2.1.2.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-2.1.2.jar) |
+| [GWT 2.2.0](http://www.gwtproject.org/versions.html) | [gwt-voices-2.0.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-2.0.0.jar) |
+| [GWT 2.1.1](http://www.gwtproject.org/versions.html) | [gwt-voices-2.0.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-2.0.0.jar) |
+| [GWT 2.1.0](http://www.gwtproject.org/versions.html) | [gwt-voices-2.0.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-2.0.0.jar) |
+| [GWT 2.0](http://www.gwtproject.org/versions.html) | [gwt-voices-1.7.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.7.0.jar) |
+| [GWT 1.7.0](http://www.gwtproject.org/versions.html) | [gwt-voices-1.6.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.6.0.jar) |
+| [GWT 1.6.4](http://www.gwtproject.org/versions.html) | [gwt-voices-1.6.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.6.0.jar) |
+| [GWT 1.5.3](http://www.gwtproject.org/versions.html) | [gwt-voices-1.5.5.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.5.5.jar) |
+| [GWT 1.5.2](http://www.gwtproject.org/versions.html) | [gwt-voices-1.5.5.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.5.5.jar) |
+| [GWT 1.5.1](http://www.gwtproject.org/versions.html) (1.5 RC2) | [gwt-voices-1.5.5.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.5.5.jar) |
+| [GWT 1.5.0](http://www.gwtproject.org/versions.html) (1.5 RC1) | [gwt-voices-1.5.5.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.5.5.jar) |
+| [GWT 1.4.62](http://www.gwtproject.org/versions.html) (1.4 update 2) | [gwt-voices-1.0.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.0.0.jar) |
+| [GWT 1.4.61](http://www.gwtproject.org/versions.html) (1.4 update) | [gwt-voices-1.0.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.0.0.jar) |
+| [GWT 1.4.60](http://www.gwtproject.org/versions.html) (1.4) | [gwt-voices-1.0.0.jar](https://gwt-voices.storage.googleapis.com/gwt-voices-1.0.0.jar) |
 
 
 # Examples & Demos #
 ## Working examples ##
   * Play [Hornet Blast](http://allen-sauer.com/com.allen_sauer.gwt.game.hornetblast.HornetBlast/HornetBlast.html) or watch it on [YouTube](http://www.youtube.com/watch?v=ViCyl-WNIeI#t=15m30s).
-  * Try the [sound demo](http://allen-sauer.com/com.allen_sauer.gwt.voices.demo.VoicesDemo/VoicesDemo.html) ([source code](http://code.google.com/p/gwt-voices/source/browse/trunk/Voices/demo/)):
+  * Try the [sound demo](http://allen-sauer.com/com.allen_sauer.gwt.voices.demo.VoicesDemo/VoicesDemo.html) ([source code](https://github.com/fredsa/gwt-voices/tree/master/Voices/demo/)):
 
-> [![](http://gwt-voices.googlecode.com/files/33637__HerbertBoland__CinematicBoomNorm-2007-09-19.png)](http://allen-sauer.com/com.allen_sauer.gwt.voices.demo.VoicesDemo/VoicesDemo.html)
+> [![](http://storage.googleapis.com/gwt-voices/33637__HerbertBoland__CinematicBoomNorm-2007-09-19.png)](http://allen-sauer.com/com.allen_sauer.gwt.voices.demo.VoicesDemo/VoicesDemo.html)
 
 
 ## Adding the gwt-voices Module to your Eclipse Project ##
 
-  1. Download the latest [gwt-voices-&lt;version&gt;.jar](https://code.google.com/p/gwt-voices/wiki/Downloads).
+  1. Download the latest [gwt-voices-&lt;version&gt;.jar](https://github.com/fredsa/gwt-voices/blob/wiki/Downloads.md).
     * Note for Maven users: Releases are also available in [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Ccom.allen-sauer.gwt.voices) with groupId `com.allen-sauer.gwt.voices` and artifact `gwt-voices`.
-  1. Create a GWT Eclipse project as instructed here: http://code.google.com/webtoolkit/usingeclipse.html#creating
+  1. Create a GWT Eclipse project as instructed here: http://www.gwtproject.org/usingeclipse.html#creating
   1. Add the gwt-voices jar to your project via one of these two methods:
     * Right-click on the project node in the Package Explorer and select 'Build Path > Add External Archives...'. Then, specify the location of the `gwt-voices-<version>.jar` file.
     * Copy the `gwt-voices-<version>.jar` file into your project's `war/WEB-INF/lib` directory. Then, in the Project Explorer view, right click the jar file and select 'Build Path > Add to Build Path'
   1. Make sure the GWT compiler can find the gwt-voices source code. Modify your `*.gwt.xml` module to inherit gwt-dnd support:
-```
+```XML
   <!-- Inherit sound support -->
   <inherits name='com.allen_sauer.gwt.voices.gwt-voices'/>
 ```
-  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [Subversion trunk demo directory](http://gwt-voices.googlecode.com/svn/trunk/Voices/demo/) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.voice.demo` package). See the [Using Source with Eclipse](http://code.google.com/p/gwt-voices/wiki/UsingSourceWithEclipse) wiki for more details.
+  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [demo directory](https://github.com/fredsa/gwt-voices/tree/master/Voices/demo/) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.voice.demo` package). See the [Using Source with Eclipse](https://github.com/fredsa/gwt-voices/blob/wiki/UsingSourceWithEclipse.md) wiki for more details.
 
 
 ## A Quick Example ##
-```
+```Java
 package com.mycompany.client;
 
 import com.google.gwt.core.client.EntryPoint;
@@ -75,7 +75,7 @@ public class SimpleApplication implements EntryPoint {
 
 
 ## A More Elaborate Example ##
-```
+```Java
 package com.mycompany.client;
 
 import com.google.gwt.core.client.EntryPoint;
@@ -182,8 +182,8 @@ public class MyApplication implements EntryPoint {
 
 
 # Load State Support #
-Due to browser limitations it is sometimes not possible to know if a certain sound will in fact play or has played. However, gwt-voices does provide you information on what level of detail is available for each sound file. This will vary by browser, by platform, by MIME type and by available plugins supporting audio. Here's the relevant documentation from [Sound.java](http://code.google.com/p/gwt-voices/source/browse/trunk/Voices/src/com/allen_sauer/gwt/voices/client/Sound.java).
-```
+Due to browser limitations it is sometimes not possible to know if a certain sound will in fact play or has played. However, gwt-voices does provide you information on what level of detail is available for each sound file. This will vary by browser, by platform, by MIME type and by available plugins supporting audio. Here's the relevant documentation from [Sound.java](https://github.com/fredsa/gwt-voices/blob/master/Voices/src/com/allen_sauer/gwt/voices/client/Sound.java).
+```Java
   enum LoadState {
     /**
      * Play back of this sound's MIME type is known NOT to be supported.
@@ -232,7 +232,7 @@ Due to browser limitations it is sometimes not possible to know if a certain sou
 
 # Debugging #
 gwt-voices uses one of several methods to playback audio, depending on your browser, your operating system, which extensions and plugins are installed and what the MIME Type is of the file your're trying to play. In order in which playback techniques are attempted can be influenced via code:
-```
+```Java
 // Try HTML5 first
 soundController.setPreferredSoundTypes(SoundType.HTML5);
 
@@ -240,12 +240,10 @@ soundController.setPreferredSoundTypes(SoundType.HTML5);
 soundController.setPreferredSoundTypes(SoundType.WEB_AUDIO, SoundType.FLASH, SoundType.HTML5);
 ```
 or via the `gwt-voices` URL query parameter, which you can appended to the end of your URLs:
-```
-http://yourapp.com/game.html?gwt-voices=webaudio
-http://yourapp.com/game.html?gwt-voices=flash
-http://yourapp.com/game.html?gwt-voices=html5
-http://yourapp.com/game.html?gwt-voices=native
-```
+  * http://yourapp.com/game.html?gwt-voices=webaudio
+  * http://yourapp.com/game.html?gwt-voices=flash
+  * http://yourapp.com/game.html?gwt-voices=html5
+  * http://yourapp.com/game.html?gwt-voices=native
 
 You can see all these implementations at work here:
 > http://allen-sauer.com/com.allen_sauer.gwt.voices.demo.VoicesDemo/VoicesDemo.html
@@ -255,11 +253,11 @@ Out of the box, Web Audio is tried first on supported browsers (currently Chrome
 
 You can confirm which Audio implementation is being used by expecting the DOM after you begun using gwt-voices. You can use the Chrome Developer tools or Firebug and friends to look at the DOM.
   * In the **Web Audio** case you'll see an empty `DIV` like this at end of the document BODY:
-```
+```HTML
 <div style="position: absolute; overflow: hidden; left: -500px; top: -500px; width: 0px; height: 0px; "></div>
 ```
   * In the **HTML5 Audio** case you'll see the same empty `DIV`, followed by an AUDIO tag for each individual sound:
-```
+```HTML
 <div style="position: absolute; overflow: hidden; left: -500px; top: -500px; width: 0px; height: 0px; "></div>
 <audio tabindex="0" src="path/to/your/foo.mp3"></audio>
 <audio tabindex="0" src="path/to/your/bar.mp3"></audio>
@@ -268,7 +266,7 @@ You can confirm which Audio implementation is being used by expecting the DOM af
 <audio tabindex="0" src="path/to/your/chirp.mp3"></audio>
 ```
   * In the **Flash** case you'll see that the `DIV` contains an `OBJECT` tag with id `gwtVoices1000`, like this:
-```
+```HTML
 <div style="position: absolute; overflow: hidden; left: -500px; top: -500px; width: 0px; height: 0px; ">
   <object id="gwtVoices1000" type="application/x-shockwave-flash"
           data="http://chrome.angrybirds.com/fowl/gwt-voices.swf">
@@ -277,7 +275,7 @@ You can confirm which Audio implementation is being used by expecting the DOM af
 </div>
 ```
   * In the **native** case you'll see that the DIV contains `OBJECT` or `BGSOUND` elements for each audio file, like this:
-```
+```HTML
 <div style="position: absolute; overflow: hidden; left: -500px; top: -500px; width: 0px; height: 0px; ">
   <object data="freesoundproject/9874__vixuxx__crow.au" autostart="true" volume="0"></object>
 </div>

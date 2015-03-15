@@ -1,9 +1,9 @@
 # Prerequisites #
-  1. Get the latest [Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/) release supported by the [Google Plugin for Eclipse](http://code.google.com/eclipse).
-  1. Install the [Google Plugin for Eclipse](http://code.google.com/eclipse)
-  1. Use the Google Plugin for Eclipse to download the GWT SDK for you by following the appropriate [instructions](http://code.google.com/eclipse/docs/getting_started.html).
+  1. Get the latest [Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/) release supported by the [Google Plugin for Eclipse](https://developers.google.com/eclipse).
+  1. Install the [Google Plugin for Eclipse](https://developers.google.com/eclipse)
+  1. Use the Google Plugin for Eclipse to download the GWT SDK for you by following the appropriate [instructions](https://developers.google.com/eclipse/docs/getting_started).
   1. Install and configure the Open Source Flex SDK compiler
-    * Download and install the [Open Source Flex SDK](http://opensource.adobe.com/wiki/display/flexsdk/Downloads)
+    * Download and install the [Open Source Flex SDK](http://sourceforge.net/adobe/flexsdk/)
     * Select `Windows -> Preferences -> Run/Debug -> String Substitution`, then select `New...` to create a new variable named `_MXMLC`
       * Name: `_MXMLC`
       * Value: /complete/path/to/the/`mxmlc`/compiler/executable
@@ -14,7 +14,7 @@
 # Checking out gwt-voices using EGit #
   1. Checkout the code
     1. **File > Import > Git > Projects from Git > Clone...**
-    1. Set the URI to `https://code.google.com/p/gwt-voices/` which will give you the source code for the gwt-voices library, the source code for the demo (examples), the getting-started launch configuration and the Eclipse project. Click **Next**.
+    1. Set the URI to `https://github.com/fredsa/gwt-voices` which will give you the source code for the gwt-voices library, the source code for the demo (examples), the getting-started launch configuration and the Eclipse project. Click **Next**.
     1. Specify the `master` branch. Click **Next**.
     1. Optionally, consider setting the **Directory** to `/path/to/your/workspace/gwt-voices`, so that your imported project working tree is checked out inside the git clone.
     1. Click **Finish**. Then select the `gwt-voices` clone you just created. Click **Next**.

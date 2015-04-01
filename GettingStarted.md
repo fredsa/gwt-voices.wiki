@@ -38,7 +38,7 @@ Please make sure your you GWT and gwt-voices versions are compatible.
 
 ## Adding the gwt-voices Module to your Eclipse Project ##
 
-  1. Download the latest [gwt-voices-&lt;version&gt;.jar](https://github.com/fredsa/gwt-voices/blob/wiki/Downloads.md).
+  1. Download the latest [gwt-voices-&lt;version&gt;.jar](https://github.com/fredsa/gwt-voices/wiki/Downloads).
     * Note for Maven users: Releases are also available in [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Ccom.allen-sauer.gwt.voices) with groupId `com.allen-sauer.gwt.voices` and artifact `gwt-voices`.
   1. Create a GWT Eclipse project as instructed here: http://www.gwtproject.org/usingeclipse.html#creating
   1. Add the gwt-voices jar to your project via one of these two methods:
@@ -49,7 +49,7 @@ Please make sure your you GWT and gwt-voices versions are compatible.
   <!-- Inherit sound support -->
   <inherits name='com.allen_sauer.gwt.voices.gwt-voices'/>
 ```
-  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [demo directory](https://github.com/fredsa/gwt-voices/tree/master/Voices/demo/) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.voice.demo` package). See the [Using Source with Eclipse](https://github.com/fredsa/gwt-voices/blob/wiki/UsingSourceWithEclipse.md) wiki for more details.
+  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [demo directory](https://github.com/fredsa/gwt-voices/tree/master/Voices/demo/) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.voice.demo` package). See the [Using Source with Eclipse](https://github.com/fredsa/gwt-voices/wiki/UsingSourceWithEclipse) wiki for more details.
 
 
 ## A Quick Example ##

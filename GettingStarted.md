@@ -30,10 +30,10 @@ Please make sure your you GWT and gwt-voices versions are compatible.
 
 # Examples & Demos #
 ## Working examples ##
-  * Play [Hornet Blast](http://allen-sauer.com/com.allen_sauer.gwt.game.hornetblast.HornetBlast/HornetBlast.html) or watch it on [YouTube](http://www.youtube.com/watch?v=ViCyl-WNIeI#t=15m30s).
-  * Try the [sound demo](http://allen-sauer.com/com.allen_sauer.gwt.voices.demo.VoicesDemo/VoicesDemo.html) ([source code](https://github.com/fredsa/gwt-voices/tree/master/Voices/demo/)):
+  * Play [Hornet Blast](https://hornet-blast.appspot.com/) or watch it on [YouTube](http://www.youtube.com/watch?v=ViCyl-WNIeI#t=15m30s).
+  * Try the [sound demo](http://gwt-voices.appspot.com/demo/VoicesDemo.html) ([source code](https://github.com/fredsa/gwt-voices/tree/master/Voices/demo/)):
 
-> [![](http://storage.googleapis.com/gwt-voices/33637__HerbertBoland__CinematicBoomNorm-2007-09-19.png)](http://allen-sauer.com/com.allen_sauer.gwt.voices.demo.VoicesDemo/VoicesDemo.html)
+> [![](http://storage.googleapis.com/gwt-voices/33637__HerbertBoland__CinematicBoomNorm-2007-09-19.png)](http://gwt-voices.appspot.com/demo/VoicesDemo.html)
 
 
 ## Adding the gwt-voices Module to your Eclipse Project ##
